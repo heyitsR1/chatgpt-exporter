@@ -15,7 +15,7 @@ ChatZippy is a free Chrome extension. It runs in your browser, uses the ChatGPT 
 | Save one ChatGPT chat as a file | **Download** button next to Share on chatgpt.com: PDF, Markdown, JSON, or a ZIP with every upload and generated image |
 | Download a whole ChatGPT project | **Download Entire Project**: one ZIP with the project instructions, a `files/` folder and a `chats/` folder |
 | Download all files from a ChatGPT project | **Download All Files**, from the side panel while the project is open |
-| Back up your entire ChatGPT account | **Export everything**: every chat, project, file, image and your memory, saved to a folder. Run it again and only new chats are added |
+| Back up your entire ChatGPT account | **Export everything**: your chats, projects, files, images and memory, saved to a folder. Run it again and only new chats are added |
 | Continue a chat that hit the length limit | **Continue** opens a new chat (in the same project) with the whole conversation attached and a recap prompt ready |
 | Move a ChatGPT project to Codex | One click builds a Codex-ready folder: `AGENTS.md` with the project instructions, files in `docs/`, every chat in `chats/` |
 | Find something you said months ago | The **Library** searches every message, not just chat titles. The index stays on your computer |
@@ -46,7 +46,7 @@ ChatGPT itself has no "download all" for a project's files. Full guide: [Export 
 
 1. Click the ChatZippy icon, then **Export everything**. A page opens and finds what's in your account.
 2. Pick a folder on your computer.
-3. It saves every chat, project, file, image, your memory and profile into that folder. If it stops, open it again: only what's missing is added.
+3. It saves your chats, projects, files, images, memory and profile into that folder. If it stops, open it again: only what's missing is added.
 
 The folder also gets `CONTEXT.md` and `AGENTS.md` context packs, so you can hand your history to another AI assistant.
 
