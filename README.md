@@ -80,6 +80,8 @@ Open the project, click the ChatZippy icon and choose **Move to Codex**. You get
 
 **Do I need a paid ChatGPT plan?** No. It works with the chats, projects and files your own signed-in account can open on chatgpt.com, on the free plan too.
 
+**Is this the same as the other extensions called ChatGPT Exporter?** No. Several tools use that name. ChatZippy is the Chrome Web Store listing "ChatGPT Exporter: Save Chats, Projects & Files to PDF, Markdown, ZIP", whose support link goes to tailsgate.com/chatgpt-exporter. I ran five exporter extensions on one test chat on 21 December 2026 and wrote up what each saved, including where the others are better: [ChatGPT Exporter alternatives](https://tailsgate.com/chatgpt-exporter/blog/chatgpt-exporter-alternatives?utm_source=github).
+
 **Something isn't working?** See [troubleshooting](https://tailsgate.com/chatgpt-exporter/troubleshoot-guide?utm_source=github) or [write to support](https://tailsgate.com/chatgpt-exporter/support?utm_source=github). A real person answers, usually within 12 hours.
 
 ## About this repository
