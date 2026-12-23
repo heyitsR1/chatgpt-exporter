@@ -72,7 +72,7 @@ Open the project, click the ChatZippy icon and choose **Move to Codex**. You get
 
 **Is ChatZippy free?** Yes. The free version exports 5 chats a day, one full project, and a sample of Export everything, with no account and no trial that ends. Pro (monthly, yearly or a one-time lifetime licence) removes every limit.
 
-**Are my chats uploaded anywhere?** No. Exports, backups and the search index are built and stored on your computer. The only network call of our own is a licence check for Pro.
+**Are my chats uploaded anywhere?** No. Exports, backups and the search index are built and stored on your computer. What does reach our server: a licence check for Pro, counts of the buttons and steps you use (a random id, no titles, names or content), and a problem report when you send one. The [privacy policy](https://tailsgate.com/chatgpt-exporter/privacy?utm_source=github) lists every request.
 
 **Do I need to log in to anything?** No. It uses the chatgpt.com session you already have.
 
