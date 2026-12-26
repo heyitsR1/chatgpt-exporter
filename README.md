@@ -60,6 +60,8 @@ When ChatGPT says *"You've reached the maximum length for this conversation"*, c
 
 Open the project, click the ChatZippy icon and choose **Move to Codex**. You get a folder with `AGENTS.md` (the project's instructions), the project files in `docs/` and every chat in `chats/`, plus a prompt to paste into Codex (desktop app, terminal or editor) that unpacks it.
 
+Codex has no import for ChatGPT projects (OpenAI's import covers Claude Code, Claude Cowork and Cursor), so a folder is the way across. Full guide, including the free by-hand route: [How to move a ChatGPT project to Codex](https://tailsgate.com/chatgpt-exporter/blog/move-chatgpt-project-to-codex?utm_source=github).
+
 ## Screenshots
 
 | | |
